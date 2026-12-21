@@ -66,6 +66,7 @@ The Agent-to-Agent (A2A) protocol is an open standard initiated by Google design
 
 - [Currency Converter Agent (LangGraph)](https://github.com/google/A2A/blob/main/samples/python/agents/langgraph/README.md) - A sample A2A server that converts currencies using LangGraph
 - [Image Generation Agent (CrewAI)](https://github.com/google/A2A/blob/main/samples/python/agents/crewai/README.md) - A sample A2A server that generates images using CrewAI
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Tutorials and Guides
 
